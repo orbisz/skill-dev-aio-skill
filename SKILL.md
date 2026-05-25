@@ -296,6 +296,12 @@ Agent 倾向于"少触发"而非"多触发"，所以 description 要写得"积�
 
 脚本设计遵循零依赖原则，仅使用 Python 标准库。
 
+## 自我进化机制
+每次执行完本 Skill 后：
+1. 评估输出是否达成目标（pass / fail）
+2. fail 时反思失败原因，在 diary/YYYY-MM-DD.md 追加「失败案例 + 修复建议」
+3. 某条修复建议在最近 3 次执行中被反复提及时，提炼为正式规则，提交 PR 修改本 SKILL.md
+
 ## 参考资源
 
 - `references/create-guide.md` — 快速创建 Skill 详细指南（四步思考法、模板、description 技巧）
